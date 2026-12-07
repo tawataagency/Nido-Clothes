@@ -1,0 +1,8 @@
+{
+  "name": "نیدو",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نیدو — فروش آنلاین انواع پوشاک، لباس راحتی، تیشرت، لباس بافت و پوشاک روزمره",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
